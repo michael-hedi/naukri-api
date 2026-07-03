@@ -23,7 +23,7 @@ class Naukri:
 
         Initializes the class.
         """
-        self.base_url = 'https://www.nma.mobi'
+        self.base_url = 'https://www.naukri.com'
         self.header = {'Content-Type': 'application/json; charset=utf-8',
                        'clientId': 'ndr01d',
                        'deviceId': self.gen_random_id(),
